@@ -189,8 +189,8 @@ ul{margin:0;padding:0;list-style:none}
 .story__n{font:900 56px/1 var(--display)}
 .story__n small{font-size:20px;letter-spacing:0}
 .story p{line-height:1.55}
-.story__q{font:700 24px/1.25 var(--body);letter-spacing:-.2px}
-.story--quote p{color:var(--muted)}
+.story__q{font:400 19px/1.5 var(--body)}
+.story__q .hl{font-weight:700}
 .story__who{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:14px}
 .story__who img{width:46px;height:46px;border-radius:50%;object-fit:cover}
 .story--ph{border-style:dashed;background:transparent}
